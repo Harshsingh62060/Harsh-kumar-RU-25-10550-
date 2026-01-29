@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>News: Operation Sindoor</title>
+
+  <style>
+    /* internal CSS demonstrating box model, background image, borders, margins, padding */
+    body{
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: url('operation sindoor background.webp') center/cover no-repeat; /* background image */
+    }
+    .container{
+      max-width: 800px;
+      margin: 30px auto;               /* margin */
+      background: rgba(255,255,255,0.95);
+      border: 2px solid #223344;       /* border */
+      padding: 18px;                   /* padding */
+      box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+      box-sizing: border-box;          /* box model control */
+    }
+    header h1{ margin:0 0 8px 0; font-size:1.25rem; color:#173b5f; }
+    .meta{ color:#666; font-size:0.9rem; margin-bottom:12px; }
+    article p{ margin:10px 0; line-height:1.45; }
+    .highlight{ border-left:4px solid #e04; padding-left:10px; margin:12px 0; }
+    footer{ font-size:0.85rem; color:#555; margin-top:14px; }
+    /* simple responsive approach without media queries: keep fluid */
+    img.thumb{ float:right; margin:0 0 10px 12px; width:160px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Operation Sindoor — Brief Update</h1>
+      <div class="meta">Posted: 12 November 2025 • Source summary</div>
+    </header>
+
+    <article>
+      <img class="thumb" src="Operation Sindoor.webp" alt="Operation Sindoor image">
+      <p>Indian security sources reported that Operation Sindoor was active following a series of strikes and counterterror responses linked to the Pahalgam attack and subsequent incidents.</p>
+
+      <p class="highlight">The operation was initiated as a coordinated, precision campaign by Indian armed forces on 7 May 2025; official briefings describe it as targeting terrorist infrastructure with tri-service coordination.</p>
+
+      <p>Key points:</p>
+      <ul>
+        <li>Trigger: the Pahalgam terrorist attack in April 2025.</li>
+        <li>Nature: targeted strikes against identified terror camps and infrastructure.</li>
+        <li>Reported aim: degrade cross-border terror capabilities and improve domestic security.</li>
+      </ul>
+    </article>
+
+    <footer>
+      <p>For full official details see government releases and verified news outlets.</p>
+      <p>References: news reports and official press notes.</p>
+    </footer>
+  </div>
+</body>
+</html>

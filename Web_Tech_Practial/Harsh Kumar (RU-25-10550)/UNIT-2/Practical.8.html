@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Simple Selectors Demo - Paragraphs</title>
+  <style>
+    /* universal selector: applies base font */
+    * { font-family: Arial, sans-serif; }
+
+    /* group selector: headings share color */
+    h1, h2 { color: #1a5a4a; }
+
+    /* id selector: unique statement style */
+    #unique { color: #2b5a9e; font-weight: bold; }
+
+    /* class selector: reusable paragraph style */
+    .note { color: #333333; }
+
+    /* descendant selector: paragraphs inside .highlight get special color */
+    .highlight p { color: #8a2b2b; }
+
+    /* small visual separation using only line-height (avoids box-model properties) */
+    p { line-height: 1.5; }
+  </style>
+</head>
+<body>
+
+  <h1>CSS Selectors — Simple Statements</h1>
+
+  <h2>Universal</h2>
+  <p>Universal selector (*) sets the base font for all text on this page.</p>
+
+  <h2>Id</h2>
+  <p id="unique">This is a unique statement styled with an id selector (#unique).</p>
+
+  <h2>Class</h2>
+  <p class="note">This paragraph uses a class selector (.note) which can be reused on many paragraphs.</p>
+  <p class="note">Another sentence using the same class to show consistent styling across statements.</p>
+
+  <h2>Descendant</h2>
+  <div class="highlight">
+    <p>This paragraph is inside an element with class "highlight" and is styled by the descendant selector (.highlight p).</p>
+  </div>
+
+  <h2>Group</h2>
+  <p>Group selector example: both the page title (h1) and section titles (h2) share color rules defined together.</p>
+
+  <h2>Summary</h2>
+  <p>These short statements demonstrate universal, id, class, descendant, and group selectors using simple paragraphs.</p>
+
+</body>
+</html>

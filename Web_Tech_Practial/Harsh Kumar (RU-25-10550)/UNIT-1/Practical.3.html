@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta>
+  <title>Dress List and Prices</title>
+</head>
+<body>
+
+  <h1>Dress Catalogue</h1>
+  <p>Below is a simple table showing dresses, their company (brand) and price. The table demonstrates merged cells, alignment, and a caption.</p>
+
+  <table border="1" cellpadding="6" cellspacing="0">
+    <caption><strong>Dress List — Brand and Price</strong></caption>
+
+    <!-- Top header spanning all columns -->
+    <tr>
+      <th colspan="4" align="center">Autumn Collection 2025</th>
+    </tr>
+
+    <!-- Column headers -->
+    <tr>
+      <th align="left">S. No.</th>
+      <th align="left">Dress Name</th>
+      <th align="left">Company</th>
+      <th align="right">Price (INR)</th>
+    </tr>
+
+    <!-- First brand: rowspan used to group dresses from same company -->
+    <tr>
+      <td align="center">1</td>
+      <td>Floral Midi Dress</td>
+      <td rowspan="2" valign="middle">Sunrise Apparel</td>
+      <td align="right">1,499</td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td>Denim Shirt Dress</td>
+      <!-- Company cell above spans into this row -->
+      <td align="right">1,799</td>
+    </tr>
+
+    <!-- Second brand with single item -->
+    <tr>
+      <td align="center">3</td>
+      <td>Classic A-line</td>
+      <td>Elm & Co.</td>
+      <td align="right">1,299</td>
+    </tr>
+
+    <!-- Third brand: show merged cells for description spanning two columns -->
+    <tr>
+      <td align="center">4</td>
+      <td colspan="2">Evening Gown — Satin finish (Starline Couture)</td>
+      <td align="right">4,999</td>
+    </tr>
+
+    <!-- Fourth brand with three items demonstrating rowspan -->
+    <tr>
+      <td align="center">5</td>
+      <td>Casual Shirt Dress</td>
+      <td rowspan="3" valign="middle">Harbor Threads</td>
+      <td align="right">899</td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
+      <td>Striped Shirt Dress</td>
+      <td align="right">949</td>
+    </tr>
+    <tr>
+      <td align="center">7</td>
+      <td>Checked Shirt Dress</td>
+      <td align="right">899</td>
+    </tr>
+
+    <!-- Footer row merged to show total number of items -->
+    <tr>
+      <td colspan="3" align="left"><strong>Total Items Listed</strong></td>
+      <td align="right"><strong>7</strong></td>
+    </tr>
+  </table>
+
+  <p>Notes:</p>
+  <ul>
+    <li>Prices are shown in Indian Rupees (INR).</li>
+    <li>This table uses colspan and rowspan to merge cells and demonstrate layout features.</li>
+  </ul>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rungta International Skills University</title>
+  <style>
+    :root{--accent:#0b63a6;--muted:#556;font-size:16px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,Arial,sans-serif;line-height:1.4;color:#102;padding:1rem;background:#f5fbff}
+    header h1{color:var(--accent);font-size:1.25rem}
+    header p{color:var(--muted);font-size:0.95rem;margin-top:.25rem}
+    nav{margin-top:.5rem}
+    nav a{color:var(--accent);text-decoration:none;margin-right:.6rem;font-weight:600;font-size:.95rem}
+    .layout{display:block;margin-top:1rem}
+    .cards{display:grid;grid-template-columns:1fr;gap:.8rem}
+    .card{background:#fff;padding:.8rem;border-radius:.5rem;box-shadow:0 6px 14px rgba(10,30,60,.06)}
+    .card h3{color:#0a3f66;font-size:1rem;margin-bottom:.3rem}
+    footer{margin-top:1rem;color:var(--muted);font-size:.9rem}
+    @media(min-width:700px){
+      .layout{display:grid;grid-template-columns:1fr 300px;gap:1rem}
+      .cards{grid-column:1/2;grid-template-columns:repeat(2,1fr)}
+      aside{grid-column:2/3}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Rungta International Skills University</h1>
+    <p>Industry-aligned skill education — engineering, hospitality, business, applied tech</p>
+    <nav><a href="#programs">Programs</a><a href="#admission">Admission</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <div class="layout">
+    <main>
+      <section id="programs" class="cards">
+        <article class="card">
+          <h3>B.Tech Computer Science (AI &amp; ML)</h3>
+          <p>Hands-on labs, projects with industry partners and Google-aligned modules.</p>
+        </article>
+        <article class="card">
+          <h3>Diploma in Hospitality</h3>
+          <p>Practical kitchen and service training with live industry exposure.</p>
+        </article>
+        <article class="card">
+          <h3>Short Professional Courses</h3>
+          <p>Cloud, Data Analytics, Full-stack Web — designed for quick job readiness.</p>
+        </article>
+        <article class="card">
+          <h3>Incubation & Startups</h3>
+          <p>Mentorship, seed support and workspace for student ventures.</p>
+        </article>
+      </section>
+
+      <section id="admission" style="margin-top:.9rem">
+        <div class="card">
+          <h3>Admission Snapshot</h3>
+          <p style="color:var(--muted)">Apply online; documents: mark sheets, ID, photo. Scholarships available.</p>
+        </div>
+      </section>
+    </main>
+
+    <aside>
+      <div class="card">
+        <h3>Quick Facts</h3>
+        <p style="color:var(--muted)">Mode: On-campus & hybrid • Focus: skill-based employability</p>
+        <h3 style="margin-top:.6rem">Contact</h3>
+        <p style="color:var(--muted)">admissions@rungtauniv.example<br>+91 9XXXXXXXXX</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <p>© Rungta International Skills University • Last updated: 2025-11-12</p>
+  </footer>
+</body>
+</html>
